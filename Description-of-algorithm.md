@@ -7,16 +7,14 @@ Dokładny opis:
 2. Szukamy pierwszej możliwej krawędzi, którą możemy dodać do grafu SG1
 a) iterujemy po krawędziach grafu G1, gdy graf SG1 jest pusty, 
 b) iterujemy po krawędziach w grafie G1 sąsiadujących z krawędziami w grafie G1 odpowiadającymi krawędziom zawartym w SG1.
-3. Jeśli krawędź została znaleziona, przechodzimy do punkty 4. Jeśli nie to przechodzimy do punktu X.
-4. Dodajemy krawędź do SG1 i wierzchołki incydentne do tej krawędzi (te, których SG1 nie posiada).
-5. Szukamy pierwszej możliwej krawędzi, którą możemy dodać do grafu SG2
+3. Jeśli krawędź została znaleziona, to dodajemy tę krawędź do SG1 i wierzchołki incydentne do tej krawędzi (te, których SG1 nie posiada). Jeśli nie to przechodzimy do punktu 8.
+4. Szukamy pierwszej możliwej krawędzi, którą możemy dodać do grafu SG2
 a) iterujemy po krawędziach grafu G2, gdy graf SG2 jest pusty, 
 b) iterujemy po krawędziach w grafie G2 sąsiadujących z krawędziami w grafie G2 odpowiadającymi krawędziom zawartym w SG2.
-6. Jeśli krawędź została znaleziona, przechodzimy do punkty 7. Jeśli nie to usuwamy ostatnio dodaną krawędź z SG1 i przechodzimy do punktu 2.
-7. Dodajemy krawędź do SG2 i wierzchołki incydentne do tej krawędzi (te, których SG2 nie posiada).
-8. Sprawdzamy, czy zmienione podgrafy SG1 i SG2 są izomorficzne. Jeśli tak to przechodzimy do kroku 9. Jeśli nie to usuwamy ostatnio dodaną krawędź z SG2 i wracamy do punktu 5.
-9. Sprawdzamy, czy dany podgraf jest większy od dotychczasowego największego wspólnego podgrafu. Jeśli jest, to nadpisujemy. Sprawdzamy również, czy nie jest on izomorficzny z jednym z wejściowych grafów. Jeśli jest to mamy ostateczne rozwiązanie. Jeśli nie to próbujemy powiększyć nasz podgraf, czyli idziemy do punktu 2. 
-10. Wszystkie opcje zostały sprawdzone. Kończymy program, wyświetlając ewentualnie znalezione rozwiązanie.
+5. Jeśli krawędź została znaleziona, to dodajemy tę krawędź do SG2 i wierzchołki incydentne do tej krawędzi (te, których SG2 nie posiada). Jeśli nie to usuwamy ostatnio dodaną krawędź z SG1 i przechodzimy do punktu 2.
+6. Sprawdzamy, czy zmienione podgrafy SG1 i SG2 są izomorficzne. Jeśli tak to przechodzimy do kroku 7. Jeśli nie to usuwamy ostatnio dodaną krawędź z SG2 i wracamy do punktu 4.
+7. Sprawdzamy, czy dany podgraf jest większy od dotychczasowego największego wspólnego podgrafu. Jeśli jest, to nadpisujemy. Sprawdzamy również, czy nie jest on izomorficzny z jednym z wejściowych grafów. Jeśli jest to mamy ostateczne rozwiązanie. Jeśli nie to próbujemy powiększyć nasz podgraf, czyli idziemy do punktu 2. 
+8. Wszystkie opcje zostały sprawdzone. Kończymy program, wyświetlając ewentualnie znalezione rozwiązanie.
 
 
 
